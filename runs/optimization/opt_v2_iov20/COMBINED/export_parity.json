@@ -1,0 +1,30 @@
+{
+  "criterion": "tolerancia estricta (bloqueante)",
+  "reference": "torch",
+  "candidate": "onnx_fp32",
+  "tolerance": {
+    "max_abs_logit": 0.0001,
+    "max_abs_prob": 1e-05
+  },
+  "abs_logit_diff": {
+    "n": 4902,
+    "mean": 1.2274519952644089e-06,
+    "median": 9.5367431640625e-07,
+    "p95": 3.337860107421875e-06,
+    "max": 1.049041748046875e-05
+  },
+  "abs_prob_diff": {
+    "n": 4902,
+    "mean": 9.742220663335416e-09,
+    "median": 4.789584617803655e-09,
+    "p95": 3.5459953401373295e-08,
+    "max": 2.6036264344497795e-07
+  },
+  "n_decision_changes": 0,
+  "status": "PASS",
+  "dataset": "COMBINED",
+  "role": "train",
+  "n_segments": 4902,
+  "n_patients": 106,
+  "warnings": []
+}

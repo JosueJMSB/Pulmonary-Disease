@@ -1,0 +1,7 @@
+version,threads,mode,peak_rss_bytes,rss_after_imports_bytes,torch_loaded
+-,1,baseline_model,140677120,89554944,False
+fp32,1,model,140677120,89276416,False
+-,1,baseline_pipeline,140677120,137441280,False
+fp32,1,pipeline,442818560,137404416,False
+int8,1,model,140677120,89378816,False
+int8,1,pipeline,380813312,137330688,False

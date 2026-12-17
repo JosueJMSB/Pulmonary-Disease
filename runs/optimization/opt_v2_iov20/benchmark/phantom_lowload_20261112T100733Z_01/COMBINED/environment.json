@@ -1,0 +1,61 @@
+{
+  "label": "phantom_lowload_20261112T100733Z_01",
+  "before": {
+    "loadavg_1_5_15": [
+      0.128,
+      0.089,
+      0.022
+    ],
+    "cpu_percent": 0.2,
+    "available_memory_bytes": 260701790208
+  },
+  "python": "3.12.3",
+  "platform": "Linux-6.8.0-146-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "cpu_model": "AMD Ryzen Threadripper PRO 5955WX 16-Cores",
+  "cpu_logical_cores": 32,
+  "cpu_physical_cores": 16,
+  "total_memory_bytes": 270090342400,
+  "packages": {
+    "numpy": "2.5.2",
+    "scipy": "1.18.1",
+    "pandas": "3.0.5",
+    "soundfile": "0.14.0",
+    "librosa": "0.11.0",
+    "scikit-learn": "1.9.0",
+    "onnxruntime": "1.31.1",
+    "onnx": "1.23.2",
+    "psutil": "7.2.2",
+    "torch": "2.11.0+cu128"
+  },
+  "torch_imported_in_this_process": false,
+  "after": {
+    "loadavg_1_5_15": [
+      1.596,
+      0.567,
+      0.199
+    ],
+    "cpu_percent": 0.2,
+    "available_memory_bytes": 260418482176
+  },
+  "conditions": {
+    "batch_size": 1,
+    "threads": [
+      1,
+      2,
+      4
+    ],
+    "warmup": 20,
+    "repetitions": 200,
+    "e2e_repetitions": 5,
+    "memory_threads": 1,
+    "inputs": "segmentos y grabaciones de desarrollo (role == 'train'); el test no se usa",
+    "session_options": {
+      "intra_op_num_threads": "segun threads",
+      "inter_op_num_threads": 1,
+      "execution_mode": "ORT_SEQUENTIAL",
+      "graph_optimization_level": "ORT_ENABLE_ALL"
+    },
+    "memory_iov_mode": "pipeline"
+  }
+}

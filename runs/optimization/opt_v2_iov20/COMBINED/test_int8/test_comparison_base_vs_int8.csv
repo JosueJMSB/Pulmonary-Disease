@@ -1,0 +1,9 @@
+metric,base_pt_publicado,onnx_int8,onnx_fp32,drop_points,int8_ci_lower,int8_ci_upper,base_ci_lower,base_ci_upper
+accuracy,0.8888888888888888,0.8518518518518519,no evaluado en test; paridad con .pt verificada en desarrollo,3.703703703703698,0.7407407407407407,0.9629629629629629,0.7777777777777778,1.0
+balanced_accuracy,0.875,0.8333333333333333,no evaluado en test; paridad con .pt verificada en desarrollo,4.166666666666674,0.7083333333333334,0.9583333333333333,0.75,1.0
+recall_copd,1.0,1.0,no evaluado en test; paridad con .pt verificada en desarrollo,0.0,1.0,1.0,1.0,1.0
+recall_negative,0.75,0.6666666666666666,no evaluado en test; paridad con .pt verificada en desarrollo,8.333333333333337,0.4166666666666667,0.9166666666666666,0.5,1.0
+macro_f1,0.8831168831168831,0.8411764705882353,no evaluado en test; paridad con .pt verificada en desarrollo,4.1940412528647775,0.699523052464229,0.9621318373071529,0.75,1.0
+min_class_recall,0.75,0.6666666666666666,no evaluado en test; paridad con .pt verificada en desarrollo,8.333333333333337,0.4166666666666667,0.9166666666666666,0.5,1.0
+auroc,0.9277777777777778,0.7722222222222223,no evaluado en test; paridad con .pt verificada en desarrollo,15.555555555555555,0.5222222222222221,1.0,0.8,1.0
+auprc_copd,0.933210504092857,0.6928831462654992,no evaluado en test; paridad con .pt verificada en desarrollo,24.03273578273578,0.5449246601351865,1.0,0.8256764021796917,1.0

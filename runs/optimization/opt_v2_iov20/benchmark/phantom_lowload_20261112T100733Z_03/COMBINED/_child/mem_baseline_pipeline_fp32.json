@@ -1,0 +1,6 @@
+{
+  "mode": "baseline_pipeline",
+  "peak_rss_bytes": 140677120,
+  "rss_after_imports_bytes": 137441280,
+  "torch_loaded": false
+}

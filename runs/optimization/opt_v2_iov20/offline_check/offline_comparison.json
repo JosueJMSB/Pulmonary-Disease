@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "detail": "predicciones identicas con y sin conexion en todos los datasets probados",
+  "datasets": {
+    "COMBINED": {
+      "bundle_sha256": "f63474b8eed6deac35c733a624b91fe07ac65c735ed86e4a28ee8b9b0e642ca7",
+      "versions": {
+        "fp32": {
+          "identical": true,
+          "all_ok": true,
+          "n_recordings": 20
+        },
+        "int8": {
+          "identical": true,
+          "all_ok": true,
+          "n_recordings": 20
+        }
+      },
+      "fp32_sha256": "7ef7a2eb74ccd40696f3a541adff66acc330eeefc0d41a52d38739a1aa233428",
+      "int8_sha256": "72334071d0a060094a4d663f453d3d37000cc7a931cba402d78613c5067e4e84",
+      "status": "PASS",
+      "detail": "predicciones identicas con y sin conexion (FP32 e INT8)"
+    }
+  },
+  "online_probe_connected": true,
+  "offline_probe_connected": false,
+  "online_transfer_manifest_sha256": "95e51ce19dc1560c974601669fe699934b92fc84d573e12505ce0e504af442b5",
+  "offline_transfer_manifest_sha256": "95e51ce19dc1560c974601669fe699934b92fc84d573e12505ce0e504af442b5",
+  "created_at_utc": "2026-11-20T16:14:25.119674+00:00"
+}

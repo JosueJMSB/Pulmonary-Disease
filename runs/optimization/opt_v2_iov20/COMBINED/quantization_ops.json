@@ -1,0 +1,40 @@
+{
+  "method": "analisis estatico del grafo QDQ guardado",
+  "node_counts": {
+    "BatchNormalization": 1,
+    "Conv": 8,
+    "DequantizeLinear": 39,
+    "Gemm": 2,
+    "MaxPool": 4,
+    "QuantizeLinear": 17,
+    "ReduceMean": 1
+  },
+  "n_quantize_linear": 17,
+  "n_dequantize_linear": 39,
+  "per_op_type": {
+    "Conv": {
+      "quantized": 8,
+      "fp32": 0
+    },
+    "MaxPool": {
+      "quantized": 4,
+      "fp32": 0
+    },
+    "ReduceMean": {
+      "quantized": 1,
+      "fp32": 0
+    },
+    "Gemm": {
+      "quantized": 2,
+      "fp32": 0
+    },
+    "BatchNormalization": {
+      "quantized": 1,
+      "fp32": 0
+    }
+  },
+  "n_compute_nodes": 16,
+  "n_quantized": 16,
+  "n_fp32": 0,
+  "fp32_op_types": []
+}

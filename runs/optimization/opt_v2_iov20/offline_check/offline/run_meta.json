@@ -1,0 +1,56 @@
+{
+  "mode": "offline",
+  "probe_connected": false,
+  "probe_targets": {
+    "1.1.1.1:53": false,
+    "8.8.8.8:53": false,
+    "1.1.1.1:443": false,
+    "9.9.9.9:443": false
+  },
+  "network_blocked_in_process": true,
+  "audio_root": "C:\\Users\\user\\Documents\\Tesis\\Prueba_conectividad_COMBINED\\transfer",
+  "started_at_utc": "2026-11-20T16:14:02.410205+00:00",
+  "transfer_manifest_sha256": "95e51ce19dc1560c974601669fe699934b92fc84d573e12505ce0e504af442b5",
+  "datasets": {
+    "COMBINED": {
+      "bundle_sha256": "f63474b8eed6deac35c733a624b91fe07ac65c735ed86e4a28ee8b9b0e642ca7",
+      "versions": {
+        "fp32": {
+          "file": "COMBINED_fp32.csv",
+          "model_sha256": "7ef7a2eb74ccd40696f3a541adff66acc330eeefc0d41a52d38739a1aa233428",
+          "n_ok": 20,
+          "n_recordings": 20
+        },
+        "int8": {
+          "file": "COMBINED_int8.csv",
+          "model_sha256": "72334071d0a060094a4d663f453d3d37000cc7a931cba402d78613c5067e4e84",
+          "n_ok": 20,
+          "n_recordings": 20
+        }
+      }
+    }
+  },
+  "environment": {
+    "python": "3.14.5",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "machine": "AMD64",
+    "cpu_model": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "cpu_logical_cores": 8,
+    "cpu_physical_cores": 4,
+    "total_memory_bytes": 8355172352,
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "pandas": "3.1.1",
+      "soundfile": "0.14.0",
+      "librosa": "1.0.1",
+      "scikit-learn": "1.9.1",
+      "onnxruntime": "1.32.0",
+      "onnx": null,
+      "psutil": "7.2.2",
+      "torch": null
+    },
+    "torch_imported_in_this_process": false
+  },
+  "finished_at_utc": "2026-11-20T16:14:14.122487+00:00"
+}

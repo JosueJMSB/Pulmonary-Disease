@@ -1,0 +1,369 @@
+{
+  "format_version": 1,
+  "dataset": "COMBINED",
+  "condition": "dn",
+  "branch": "dn",
+  "architecture": {
+    "class": "CopdCNN",
+    "in_channels": 1,
+    "channels": [
+      32,
+      64,
+      128,
+      256
+    ],
+    "hidden_units": 128,
+    "kernel_size": 3,
+    "pooling": "maxpool2x2 por bloque + media global",
+    "n_parameters": 1205921,
+    "input_shape": [
+      1,
+      64,
+      309
+    ],
+    "dropout": 0.3
+  },
+  "input": {
+    "name": "logmel",
+    "shape": [
+      "batch",
+      1,
+      64,
+      309
+    ],
+    "dtype": "float32",
+    "axes": [
+      "segment",
+      "channel",
+      "mel_band",
+      "frame"
+    ]
+  },
+  "output": {
+    "name": "logit",
+    "meaning": "logit; sigmoid(logit) = P(COPD) por segmento"
+  },
+  "normalization": {
+    "axis": "mel_band",
+    "mean": [
+      -15.06861686706543,
+      -17.926116943359375,
+      -22.474557876586914,
+      -25.42401123046875,
+      -28.988618850708008,
+      -31.16971778869629,
+      -33.97644805908203,
+      -35.378456115722656,
+      -37.49392318725586,
+      -38.6134147644043,
+      -40.44560241699219,
+      -41.003868103027344,
+      -42.29247283935547,
+      -42.64059829711914,
+      -43.829383850097656,
+      -43.75101089477539,
+      -44.366065979003906,
+      -44.01780319213867,
+      -44.548431396484375,
+      -43.85296630859375,
+      -44.283756256103516,
+      -44.02775573730469,
+      -45.39999771118164,
+      -45.80488586425781,
+      -47.50483322143555,
+      -47.886783599853516,
+      -49.74193572998047,
+      -50.00728988647461,
+      -51.374149322509766,
+      -51.08570861816406,
+      -52.02991485595703,
+      -51.668357849121094,
+      -53.218292236328125,
+      -53.28446960449219,
+      -54.741798400878906,
+      -54.66337203979492,
+      -55.945003509521484,
+      -55.556602478027344,
+      -56.71414566040039,
+      -56.512733459472656,
+      -57.64082717895508,
+      -57.622215270996094,
+      -58.24214553833008,
+      -58.97626876831055,
+      -59.35159683227539,
+      -59.67311477661133,
+      -59.933528900146484,
+      -60.17514419555664,
+      -60.305931091308594,
+      -60.434452056884766,
+      -60.71807098388672,
+      -60.89570617675781,
+      -61.095428466796875,
+      -61.34442138671875,
+      -61.55117416381836,
+      -61.6871452331543,
+      -61.829071044921875,
+      -62.271278381347656,
+      -62.53072738647461,
+      -62.87267303466797,
+      -63.3306770324707,
+      -63.65046691894531,
+      -64.20922088623047,
+      -65.09891510009766
+    ],
+    "std": [
+      10.209188461303711,
+      10.232230186462402,
+      10.878493309020996,
+      11.376389503479004,
+      12.145962715148926,
+      12.462874412536621,
+      12.874327659606934,
+      13.075927734375,
+      13.44543743133545,
+      13.56249713897705,
+      13.71085262298584,
+      13.653491020202637,
+      13.669219970703125,
+      13.561403274536133,
+      13.494361877441406,
+      13.31385326385498,
+      13.239273071289062,
+      13.196675300598145,
+      13.286698341369629,
+      13.305060386657715,
+      13.348349571228027,
+      13.33813190460205,
+      13.26478099822998,
+      13.031749725341797,
+      12.81484317779541,
+      12.639976501464844,
+      12.492877006530762,
+      12.354267120361328,
+      12.243515014648438,
+      12.260531425476074,
+      12.125994682312012,
+      12.053865432739258,
+      11.978610038757324,
+      12.081382751464844,
+      12.059709548950195,
+      12.136762619018555,
+      12.113558769226074,
+      12.207085609436035,
+      12.125744819641113,
+      12.126005172729492,
+      12.097685813903809,
+      12.186342239379883,
+      12.201740264892578,
+      12.158585548400879,
+      12.31869125366211,
+      12.521685600280762,
+      12.532934188842773,
+      12.50268840789795,
+      12.522843360900879,
+      12.592755317687988,
+      12.481790542602539,
+      12.437320709228516,
+      12.39177131652832,
+      12.306708335876465,
+      12.28000259399414,
+      12.343338012695312,
+      12.326995849609375,
+      12.268701553344727,
+      12.235082626342773,
+      12.074095726013184,
+      11.912311553955078,
+      11.698025703430176,
+      11.287945747375488,
+      10.682662010192871
+    ],
+    "n_segments": 4902,
+    "weighted": true,
+    "formula": "(logmel - mean) / std, en float32"
+  },
+  "acoustic_config": {
+    "sample_rate": 4000,
+    "segment_length": 20000,
+    "n_fft": 256,
+    "win_length": 256,
+    "hop_length": 64,
+    "center": false,
+    "window": "hann",
+    "band_low_hz": 50,
+    "band_high_hz": 1800,
+    "expected_frames": 309
+  },
+  "logmel_config": {
+    "n_mels": 64,
+    "power": 2,
+    "fmin": 50,
+    "fmax": 1800,
+    "htk": false,
+    "norm": "slaney",
+    "ref": 1.0,
+    "amin": 1e-10,
+    "top_db": 80
+  },
+  "preprocessing": {
+    "target_sr": 4000,
+    "resample_ratios": {
+      "44100": [
+        40,
+        441
+      ],
+      "10000": [
+        2,
+        5
+      ]
+    },
+    "antialias": {
+      "passband_hz": 1800.0,
+      "stopband_hz": 2000.0,
+      "cutoff_hz": 1900.0,
+      "ripple_db": 65.0,
+      "padtype": "line"
+    },
+    "intermediate_float32": true,
+    "bandpass": {
+      "low_hz": 50.0,
+      "high_hz": 1800.0,
+      "order": 4,
+      "zero_phase": true
+    },
+    "denoising": {
+      "enabled": true,
+      "window": "hann",
+      "nperseg": 256,
+      "noverlap": 192,
+      "noise_pct": 15.0,
+      "oversubtraction": 2.0,
+      "spectral_floor": 0.01
+    },
+    "amplitude": {
+      "target_rms": 0.046338372063497245,
+      "max_gain": 20.0,
+      "peak_ceiling": 0.95
+    },
+    "segmentation": {
+      "segment_seconds": 5.0,
+      "overlap": 0.5,
+      "window_samples": 20000,
+      "hop_samples": 10000
+    },
+    "calibration_counts": {
+      "denoising_fit_patients": 35,
+      "target_rms_fit_patients": 106
+    },
+    "code_sha256": "3d3d671f6a29837313aa429ab538ca2d726c1440581545ce3ac1cf812a4d7f85"
+  },
+  "classes": {
+    "names": [
+      "Control",
+      "COPD"
+    ],
+    "label_mapping": {
+      "Control": 0,
+      "COPD": 1
+    },
+    "negative_label_name": "Control",
+    "positive_label_name": "COPD"
+  },
+  "decision": {
+    "score": "sigmoid(logit)",
+    "threshold": 0.5,
+    "rule": "score >= threshold -> COPD"
+  },
+  "aggregation": {
+    "segment_to_recording": "mean",
+    "recording_to_patient": "mean",
+    "description": "media por grabacion, luego media por paciente"
+  },
+  "source": {
+    "final_run_id": "20261002T151359Z_3edb43",
+    "final_model_dir": "final_training/20261002T151359Z_3edb43/datasets/COMBINED/dn",
+    "checkpoint_sha256": "c959abf063ba1b47cc8dee20e0c4046f9f87224f15c4c5f66ffeb1e886ebd8ce",
+    "checkpoint_size_bytes": 4853369,
+    "model_manifest_sha256": "db13c427205e6c1e1a112433e09ed8e2951ea0ce29006eebe98346efd9d4279a",
+    "pipeline_fingerprint": "392758e5160c58e975c1f64b7145a82ba2cbcbd1d03b3786f57b09fecac5598c",
+    "split_csv_sha256": "8cbd701697fa24717bdffa03d18e04b56708998ead00f8c07d64f3ec0932484b",
+    "split_manifest_sha256": "e0e77711c7c8dcaec5df443f856c236e73ca67adf2c042744d61475a14b7cbc7",
+    "final_data_hashes": {
+      "COMBINED/final/segments.csv": "cb88f592376516b0363e2b17d2085dc1be3d62cc18d4592b1c7180e58281c0f4",
+      "COMBINED/final/segments_dn.npy": "5e4870bc32b1d56b4540edffded5e6e840f27ff2b9809cd95e66a0fcb9992c87",
+      "COMBINED/final/manifest.json": "b5a19b475294932873bd3eafe43a6224722eebac30e3a608fc596cee1fed2f73",
+      "COMBINED/final/preprocessing_params.json": "59aec46c84a08c932186870372593f134c5dd11af9f5b88376006bf5da1e8fdc"
+    }
+  },
+  "models": {
+    "fp32": {
+      "file": "model_fp32.onnx",
+      "sha256": "7ef7a2eb74ccd40696f3a541adff66acc330eeefc0d41a52d38739a1aa233428",
+      "size_bytes": 4826798,
+      "precision": "float32",
+      "opset": 17,
+      "exporter": "torchscript",
+      "torch_version": "2.11.0+cu128",
+      "onnx_version": "1.23.2",
+      "onnxruntime_version": "1.31.1",
+      "created_at_utc": "2026-11-09T19:21:12.565086+00:00",
+      "parity": {
+        "status": "PASS",
+        "max_abs_logit": 1.049041748046875e-05,
+        "max_abs_prob": 2.6036264344497795e-07,
+        "n_decision_changes": 0,
+        "n_segments": 4902,
+        "report": "export_parity.json",
+        "report_sha256": "9098ae53afc0228b3757ebcf8688d6ffd770ac035ab6311fa61b53813180d0af"
+      }
+    },
+    "int8": {
+      "file": "model_int8.onnx",
+      "sha256": "72334071d0a060094a4d663f453d3d37000cc7a931cba402d78613c5067e4e84",
+      "size_bytes": 1248243,
+      "precision": "int8 (QDQ)",
+      "derived_from_fp32_sha256": "7ef7a2eb74ccd40696f3a541adff66acc330eeefc0d41a52d38739a1aa233428",
+      "onnx_version": "1.23.2",
+      "onnxruntime_version": "1.31.1",
+      "created_at_utc": "2026-11-09T19:26:03.885870+00:00",
+      "quantization": {
+        "method": "static post-training quantization (onnxruntime.quantization.quantize_static)",
+        "format": "QDQ",
+        "activation_type": "QUInt8",
+        "weight_type": "QInt8",
+        "per_channel": true,
+        "reduce_range": false,
+        "calibration_method": "MinMax",
+        "op_types_to_quantize": "todos los admitidos",
+        "preprocess": {
+          "requested": true,
+          "ran": true,
+          "error": null,
+          "file": "model_fp32_preprocessed.onnx",
+          "sha256": "185ecb013be49b5599158f3f132139e5f4c6abb302fceb372351a1f64baf07bf"
+        },
+        "source_model_sha256": "185ecb013be49b5599158f3f132139e5f4c6abb302fceb372351a1f64baf07bf"
+      },
+      "calibration": {
+        "roles": [
+          "train"
+        ],
+        "n_segments": 512,
+        "n_patients": 106,
+        "seed": 20261104,
+        "batch_size": 16,
+        "inventory": "calibration_inventory.csv",
+        "inventory_sha256": "e5a3d04087ba1851044d10649412fed4a6db385ab49bc74e924eb34901e7bdd7"
+      },
+      "operators": {
+        "report": "quantization_ops.json",
+        "n_compute_nodes": 16,
+        "n_quantized": 16,
+        "n_fp32": 0,
+        "fp32_op_types": []
+      },
+      "frozen": true,
+      "frozen_at_utc": "2026-11-10T14:08:45.162344+00:00"
+    }
+  },
+  "created_at_utc": "2026-11-09T19:21:12.565159+00:00"
+}

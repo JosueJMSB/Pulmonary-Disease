@@ -1,0 +1,7 @@
+{
+  "onnx_fp32_bytes": 4826798,
+  "onnx_int8_bytes": 1248243,
+  "checkpoint_pt_bytes_informative": 4853369,
+  "note": "La reduccion de tamano se calcula solo entre ONNX FP32 e ONNX INT8.",
+  "reduction_pct": 74.13931554624826
+}
